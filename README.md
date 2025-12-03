@@ -19,7 +19,7 @@
 ### 1. Налаштування оточення
 Створіть файл конфігурації з прикладу:
 ```bash
-docker-compose exec laravel.test cp .env.example .env
+cp .env.example .env
 ```
 ### 2. Запуск контейнерів
 ```bash
